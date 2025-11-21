@@ -1,0 +1,73 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+*.vs
+.vs/
+*.swp
+*~
+*.swp
+.project
+.classpath
+.settings/
+*.sln.DotSettings.user
+*.userprefs
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.csproj.DotSettings.user
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Angular
+phoenix-trade-client/node_modules/
+phoenix-trade-client/dist/
+phoenix-trade-client/.angular/
+phoenix-trade-client/coverage/
+phoenix-trade-client/.nyc_output/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Docker
+*.dockerignore
+
