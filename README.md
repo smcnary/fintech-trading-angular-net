@@ -4,7 +4,7 @@ A retail and institutional trading platform built with .NET Core and Angular, de
 
 ## 1. Overview
 
-**System Name:** Phoenix Trade (placeholder)
+**System Name:** Phoenix Trade 
 
 **Domain:** Retail / Institutional Trading Platform
 
